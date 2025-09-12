@@ -1,4 +1,4 @@
-# AI IDE Prompt Agent
+# AI Prompt Architect
 
 A Next.js application that transforms plain-text feature requirements into structured, IDE-specific prompts using Google's Gemini AI. The application analyzes requirements, generates clarifying questions, and produces optimized prompts for different AI-powered development environments.
 
